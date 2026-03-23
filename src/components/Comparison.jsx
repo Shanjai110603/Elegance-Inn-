@@ -22,18 +22,23 @@ const Comparison = () => {
             <tbody className="text-gray-700 text-md">
               <tr className="border-b border-gray-100">
                 <td className="py-5 px-6 md:px-8 font-medium">Commission Costs</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 line-through text-red-400">15–30% Extra</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-green-600">0% Commission</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 text-red-400">20–30% loss</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-green-600">0%</td>
               </tr>
               <tr className="border-b border-gray-100 bg-gray-50/50">
-                <td className="py-5 px-6 md:px-8 font-medium">Room Prices</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 text-gray-600">Artificially Inflated</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-indigo-600">Lowest Guaranteed</td>
+                <td className="py-5 px-6 md:px-8 font-medium">Price</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 text-gray-600">Higher</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-indigo-600">Lower</td>
               </tr>
               <tr className="border-b border-gray-100">
-                <td className="py-5 px-6 md:px-8 font-medium">Flexibility & Modifications</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 flex justify-center text-red-400 font-medium"><X className="w-5 h-5 mr-1"/> Limited</td>
-                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-green-600">Full Flexibility</td>
+                <td className="py-5 px-6 md:px-8 font-medium">Customer Data</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 text-red-400">Not owned</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-green-600">Owned</td>
+              </tr>
+              <tr className="border-b border-gray-100 bg-gray-50/50">
+                <td className="py-5 px-6 md:px-8 font-medium">Flexibility</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-red-50/20 text-gray-500">Limited</td>
+                <td className="py-5 px-6 md:px-8 text-center bg-indigo-50/20 font-bold text-gray-900">Full control</td>
               </tr>
               <tr className="border-b border-gray-100 bg-gray-50/50">
                 <td className="py-5 px-6 md:px-8 font-medium">Customer Support</td>

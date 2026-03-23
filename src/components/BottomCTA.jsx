@@ -11,9 +11,9 @@ const BottomCTA = () => {
       </div>
       
       <div className="container mx-auto px-4 max-w-3xl relative z-10">
-        <h2 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">Skip the Middleman. Save More.</h2>
+        <h2 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">Skip Booking Apps. Save More.</h2>
         <p className="text-xl text-gray-300 mb-10 font-light">
-          Get the lowest guaranteed price with zero commission fees when you book directly with us today.
+          Book directly with us and get the best price instantly.
         </p>
 
         <a 

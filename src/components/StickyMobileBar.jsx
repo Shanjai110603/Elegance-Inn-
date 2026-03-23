@@ -34,7 +34,7 @@ const StickyMobileBar = () => {
           className="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-xl flex items-center transition shadow-lg shadow-green-500/30"
         >
           <MessageCircle className="w-4 h-4 mr-2" />
-          Book Now
+          Check Availability on WhatsApp
         </a>
       </div>
     </div>

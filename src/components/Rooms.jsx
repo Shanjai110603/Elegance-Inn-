@@ -159,7 +159,7 @@ const Rooms = () => {
                   className={`w-full flex items-center justify-center py-3.5 rounded-xl font-bold text-sm transition-all shadow-sm hover:shadow-md ${room.popular ? 'bg-indigo-600 hover:bg-indigo-700 text-white shadow-indigo-600/30' : 'bg-green-50 text-green-700 hover:bg-green-100 border border-green-200'}`}
                 >
                   <MessageCircle className="w-4 h-4 mr-2" />
-                  Book via WhatsApp
+                  Check Availability on WhatsApp
                 </a>
               </div>
             </motion.div>
@@ -216,7 +216,7 @@ const Rooms = () => {
                       rel="noreferrer"
                       className="inline-flex items-center bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-green-500/50 transition transform hover:-translate-y-1"
                     >
-                      <MessageCircle className="w-5 h-5 mr-3" /> Book Now on WhatsApp
+                      <MessageCircle className="w-5 h-5 mr-3" /> Check Availability on WhatsApp
                     </a>
                 </div>
             </motion.div>
